@@ -45,7 +45,7 @@ export const MOCK_LISTINGS = [
   {
     id: "3",
     title: "Heavy Duty Trailer – 16ft",
- dual: "Great for moving equipment or materials.",
+    description: "Great for moving equipment or materials.",
     category: "construction",
     price_per_hour: null,
     price_per_day: 75,
